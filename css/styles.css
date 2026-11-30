@@ -35,7 +35,7 @@ body {
 
 h1,
 h2 {
-    font-family: Utopia, 'Utopia Std', Georgia, serif;
+    font-family: 'Source Serif 4', Georgia, serif;
     font-weight: 400;
     margin:0;
 }
@@ -66,7 +66,7 @@ a:hover {
 {
     max-width: 960px;
     margin: 0 auto;
-    padding: 0 50px;
+    padding: 50px;
     display: flow-root; /* contain floated columns so the next section starts below them */
 }
 
@@ -91,12 +91,12 @@ a:hover {
 /* Header & Footer
 ------------------------------------*/
 header {
-    background: #8C7058;
+    background: #2B2D42; /* navy */
     color: #EDF2F4;
 }
 
 header p {
-    color: #34363a;
+    color: #8D99AE; /* slate (muted text) */
 }
 
 .profile-img {
@@ -125,7 +125,7 @@ footer {
 /* Work Experience
 ------------------------------------*/
 .work-experience {
-    background: #E6E1D6; /* cream grey */
+    background: #EDF2F4; /* off-white */
 }
 
 .company {
@@ -137,8 +137,8 @@ footer {
 /* Education
 ------------------------------------*/
 .education {
-    background: #E6E1D6;
-    z-index: 1001; 
+    background: #8D99AE; /* slate */
+    z-index: 1001;
 }
 
 /* Projects 
